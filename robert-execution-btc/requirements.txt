@@ -1,0 +1,10 @@
+numpy>=1.24
+pandas>=2.0
+torch>=2.0
+gym>=0.26
+stable-baselines3>=2.0
+ccxt>=4.0
+cryptofeed>=2.0    
+matplotlib
+seaborn
+pyyaml
